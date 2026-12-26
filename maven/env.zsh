@@ -1,1 +1,0 @@
-export MAVEN_OPTS="-Xmx32768m"
